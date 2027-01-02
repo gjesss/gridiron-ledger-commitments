@@ -1,0 +1,6 @@
+{
+  "seq": 1917,
+  "head_hash": "6bb507190b899f673b1c6b260085089ecdee4d039eedfbfd5bac5806d8cc7715",
+  "committed_at": "2027-01-02T15:00:06+00:00",
+  "algorithm": "sha256(canonical-json{seq,created_at,kind,locks_at,payload,nonce,prev_hash})"
+}
